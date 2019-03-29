@@ -7,6 +7,8 @@ First of all you need to put your Minecraft worlds to the folder, where WorldSys
 
 ![The worlds in right place](https://ibb.co/R4jXtwP) 
 
+
+
 I have two different world types as templates: Flatmap & Watermap
 
 After we have done this, we have to tell WorldSystem the names of our Worlds on configure them.
