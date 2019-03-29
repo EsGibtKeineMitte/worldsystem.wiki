@@ -5,7 +5,6 @@ In the following I will explain how to do this.
 First of all you need to put your Minecraft worlds to the folder, where WorldSystem searches for templates, this is 
 **/plugins/WorldSystem/WorldSources.**
 
-BILD?!?!?!
 ![The worlds in right place](https://ibb.co/R4jXtwP) 
 
 I have two different world types as templates: Flatmap & Watermap
@@ -13,7 +12,7 @@ I have two different world types as templates: Flatmap & Watermap
 After we have done this, we have to tell WorldSystem the names of our Worlds on configure them.
 Open the config.yml with an text-editor or like me in the terminal via nano.
 
-![WorldSystem Config](https://ibb.co/vcW2PGC)
+![WorldSystem Config](https://www.bilder-upload.eu/bild-f189d5-1553885858.png.html)
 
 Under the point **templates** you can set the two template worlds. On the first, so we have to set the name of our world here, in my case Flatmap & Watermap.
 
