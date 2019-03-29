@@ -1,4 +1,6 @@
 
+#How to set a template
+
 Well, most users of the WorldSystem won't want to use the standard worlds and will want to add their own.
 In the following I will explain how to do this.
 
@@ -28,10 +30,10 @@ After this, we are done and can reload our server to use the template worlds.
 ![Config after setting up default worlds](https://ibb.co/GshtJ9R)
 
 **In a nutshell:**
-# Put the worlds in to worldsources folder
-# Put the names in the config.yml under the point templates.
-# Set multichoose in config.yml to true or false.
-# Set the default world name under the point default.
+> Put the worlds in to worldsources folder
+> Put the names in the config.yml under the point templates.
+> Set multichoose in config.yml to true or false.
+> Set the default world name under the point default.
 
 
 
