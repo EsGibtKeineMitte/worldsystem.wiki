@@ -27,11 +27,11 @@ We just have to put the name of the world under the point default.
 After this, we are done and can reload our server to use the template worlds.
 ![Config after setting up default worlds](https://ibb.co/GshtJ9R)
 
-In a nutshell:
--> Put the worlds in to worldsources folder
--> Put the names in the config.yml under the point templates.
--> Set multichoose in config.yml to true or false.
--> Set the default world name under the point default.
+**In a nutshell:**
+# Put the worlds in to worldsources folder
+# Put the names in the config.yml under the point templates.
+# Set multichoose in config.yml to true or false.
+# Set the default world name under the point default.
 
 
 
