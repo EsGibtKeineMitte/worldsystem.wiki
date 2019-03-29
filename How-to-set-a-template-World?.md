@@ -1,5 +1,5 @@
 
-#How to set a template
+# How to set a template
 
 Well, most users of the WorldSystem won't want to use the standard worlds and will want to add their own.
 In the following I will explain how to do this.
