@@ -5,7 +5,8 @@ In the following I will explain how to do this.
 First of all you need to put your Minecraft worlds to the folder, where WorldSystem searches for templates, this is 
 **/plugins/WorldSystem/WorldSources.**
 
-![The worlds in right place](https://ibb.co/R4jXtwP)
+BILD?!?!?!
+![The worlds in right place](https://ibb.co/R4jXtwP) 
 
 I have two different world types as templates: Flatmap & Watermap
 
